@@ -22,6 +22,6 @@ Designed to replace unstable LLM-based matching with **exact + embedding similar
 .
 ├── Key Glossary School location-FINAL Dynamic.xlsx   # Glossary (A48–A300)
 ├── new school.txt                                   # Input schools (one per line)
-├── school_match_embedding.py                        # Main script
+├── update-embedding.py                            # Main script
 ├── output_new_schools.txt                           # Result
 └── README.md

@@ -1,0 +1,7 @@
+pandas>=1.5.0
+openpyxl>=3.0.10 
+
+NumPy 1.26.x
+PyTorch 2.2.x
+Python 3.11
+Transformers 4.57.3 (any new version)
